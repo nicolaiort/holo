@@ -79,6 +79,8 @@ xdg-desktop-portal-hyprland
 
 # --- DEV ---
 actionlint
+age
+sops
 beekeeper-studio-bin
 cloudflared
 electerm
