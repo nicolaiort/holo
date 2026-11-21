@@ -1,0 +1,41 @@
+{
+  "favorites": [
+    {
+      "provider": "opencode",
+      "model": "opencode-go/muse-spark-1.3-contributor"
+    },
+    {
+      "provider": "opencode",
+      "model": "opencode-go/hy4-flash-free"
+    },
+    {
+      "provider": "opencode",
+      "model": "openai/gpt-6.1-sol"
+    }
+  ],
+  "providerModelPreferences": {
+    "opencode": {
+      "hiddenModels": [],
+      "modelOrder": []
+    }
+  },
+  "speechModelId": "handy-computer/parakeet-ultra-gguf",
+  "defaultAutoPull": true,
+  "projectSettingsFolded": true,
+  "idleCompaction": "onReturn",
+  "providerInstances": {
+    "codex": {
+      "driver": "codex",
+      "enabled": false
+    },
+    "claudeAgent": {
+      "driver": "claudeAgent",
+      "enabled": false
+    },
+    "opencode": {
+      "driver": "opencode",
+      "displayName": "OpenCode",
+      "enabled": true
+    }
+  }
+}
