@@ -96,7 +96,7 @@ opentofu
 pandoc-cli
 postgresql
 python-weasyprint
-t3code-bin
+t3code-nightly-bin
 tea
 uv
 visual-studio-code-bin
