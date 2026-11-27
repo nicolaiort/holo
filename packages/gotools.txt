@@ -5,3 +5,4 @@
 github.com/git-chglog/git-chglog/cmd/git-chglog@v0.15.4
 github.com/golangci/golangci-lint/v2/cmd/golangci-lint@v2.15.0
 go.uber.org/mock/mockgen@v0.6.0
+github.com/sigstore/cosign/v3/cmd/cosign@latest
