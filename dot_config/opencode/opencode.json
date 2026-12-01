@@ -25,6 +25,14 @@
           "CONFLUENCE_API_TOKEN": "{env:CONFLUENCE_API_TOKEN}",
           "CONFLUENCE_SPACES_FILTER": "DEV,TEAM"
         }
+      },
+      "knowledge": {
+        "type": "remote",
+        "url": "https://knowledge.odit.services/mcp",
+        "oauth": false,
+        "headers": {
+          "Authorization": "Bearer {env:KNOWLEDGE_API_TOKEN}"
+        }
       }
     }
   },

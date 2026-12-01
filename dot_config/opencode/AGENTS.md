@@ -12,6 +12,13 @@
 - Prüfe im Zweifel vorher: `git config user.name && git config user.email`. Stimmt es nicht, nicht committen, sondern User fragen.
 - Gilt für alle Repos, Worktrees, Submodule, `git -C <dir>`, Skripte und automatisierte Commits.
 
+## DCO – Sign-off bei externen PRs
+
+- Viele Upstream-Repos (z.B. CloudNativePG) verlangen DCO: jeder Commit braucht einen `Signed-off-by`-Trailer mit der User-Identität aus `~/.gitconfig`.
+- `git commit -s` bzw. `git commit --amend --no-edit -s` nutzt die konfigurierte Identität und ist erlaubt — das Trailer-Verbot oben gilt nur für `opencode`-Trailer.
+- Nachträglich fixen: `git commit --amend --no-edit -s`, dann `git push --force-with-lease`.
+- Status prüfen: `gh pr checks <nr> --repo <owner>/<repo>` (`DCO pass` statt `ACTION_REQUIRED`).
+
 ## GitHub-Merges – nie squashen, immer rebase-mergen
 
 - Auf GitHub-Repos gilt: nur **Rebase-Merge** (`allow_rebase_merge=true`), **kein** Squash-Merge und **keine** Merge-Commits (`allow_squash_merge=false`, `allow_merge_commit=false`).
@@ -33,3 +40,9 @@
 
 - Immer auf Englisch kommentieren
 - PR- und Issue-Bodies immer auf Englisch
+
+## Knowledge – knowledge.odit.services immer via Knowledge-MCP
+
+- URLs auf `knowledge.odit.services` nie via `webfetch`/curl direkt lesen, immer den Knowledge-MCP (`knowledge`-Server auf `https://knowledge.odit.services/mcp`) nutzen.
+- Auth: Bearer-Token aus `~/.env.sh` (`$KNOWLEDGE_API_TOKEN`) verwenden, z.B. per `source ~/.env.sh` laden.
+- Bei MCP-Antwort `401 authentication_required`: Token in `~/.env.sh` prüfen, nicht ohne Auth weiterarbeiten.
